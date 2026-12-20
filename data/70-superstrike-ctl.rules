@@ -1,0 +1,3 @@
+# Give the logged-in user access to the Logitech G Pro X2 Superstrike's hidraw node
+# (046d:40bd, over the Lightspeed receiver or Bluetooth). Other Logitech devices are untouched.
+KERNEL=="hidraw*", SUBSYSTEMS=="hid", KERNELS=="*:046D:40BD.*", TAG+="uaccess"

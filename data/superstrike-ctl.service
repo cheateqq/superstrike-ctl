@@ -1,0 +1,10 @@
+[Unit]
+Description=Keep Logitech PRO X2 SUPERSTRIKE settings applied
+
+[Service]
+ExecStart=/usr/bin/superstrike-ctl daemon
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

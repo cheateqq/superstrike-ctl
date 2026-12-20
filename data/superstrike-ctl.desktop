@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=SUPERSTRIKE Control
+Comment=Control app for the Logitech G Pro X2 Superstrike mouse
+Exec=superstrike-ctl
+Icon=input-mouse
+Terminal=false
+Type=Application
+Categories=Settings;HardwareSettings;
+Keywords=logitech;mouse;dpi;haptics;actuation;
